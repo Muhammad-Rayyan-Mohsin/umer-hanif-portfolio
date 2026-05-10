@@ -16,14 +16,13 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Muhammad Rayyan Mohsin - AI Engineer & Researcher",
-  description: "AI Engineer & Researcher building AI-powered products and intelligent automation systems. Currently at ClientAcquisition.io serving 2,000+ clients.",
+  title: "Umer Hanif - Senior Finance Associate | Sage Intacct Specialist | Ex-EY",
+  description: "Senior Finance Associate at The Ijaz Group. Financial modeling, valuation, due diligence and Sage Intacct implementations. Ex-EY consultant based in Lahore.",
   openGraph: {
-    title: "Muhammad Rayyan Mohsin - AI Engineer & Researcher",
-    description: "Building AI-powered products and intelligent automation systems. 2,000+ clients impacted across 13+ industries.",
+    title: "Umer Hanif - Senior Finance Associate",
+    description: "Financial advisory, modeling, and Sage Intacct implementations. 6+ years across The Ijaz Group, ABL Asset Management and EY.",
     type: "website",
   },
-  metadataBase: new URL("https://rayyanmohsin.com"),
 };
 
 export default function RootLayout({

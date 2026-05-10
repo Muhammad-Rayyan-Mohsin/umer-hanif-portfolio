@@ -8,40 +8,38 @@ import { HorizontalScroll } from "@/components/ui/horizontal-scroll"
 
 const socials = [
   {
-    name: "GitHub",
-    image: "https://api.iconify.design/simple-icons/github.svg?color=white",
-    url: "https://github.com/Muhammad-Rayyan-Mohsin",
-    color: "#ffffff"
-  },
-  {
     name: "LinkedIn",
     image: "https://api.iconify.design/simple-icons/linkedin.svg?color=%230A66C2",
-    url: "https://www.linkedin.com/in/rayyan-mohsin-216713331/",
+    url: "https://www.linkedin.com/in/umerhanif-5b7ba1167",
     color: "#0A66C2"
   },
   {
     name: "Email",
     image: "https://api.iconify.design/simple-icons/gmail.svg?color=%23EA4335",
-    url: "mailto:mo.rayyan2002@gmail.com",
+    url: "mailto:umeration@gmail.com",
     color: "#EA4335"
+  },
+  {
+    name: "Phone",
+    image: "https://api.iconify.design/simple-icons/whatsapp.svg?color=%2325D366",
+    url: "tel:+923136749986",
+    color: "#25D366"
   },
 ]
 
 const techStack = [
-  { name: "Python", icon: "https://api.iconify.design/simple-icons/python.svg?color=%233776AB", color: "#3776AB" },
-  { name: "TensorFlow", icon: "https://api.iconify.design/simple-icons/tensorflow.svg?color=%23FF6F00", color: "#FF6F00" },
-  { name: "PyTorch", icon: "https://api.iconify.design/simple-icons/pytorch.svg?color=%23EE4C2C", color: "#EE4C2C" },
-  { name: "OpenAI", icon: "https://api.iconify.design/simple-icons/openai.svg?color=%23412991", color: "#412991" },
-  { name: "React", icon: "https://api.iconify.design/simple-icons/react.svg?color=%2361DAFB", color: "#61DAFB" },
-  { name: "Next.js", icon: "https://api.iconify.design/simple-icons/nextdotjs.svg?color=white", color: "#ffffff" },
-  { name: "TypeScript", icon: "https://api.iconify.design/simple-icons/typescript.svg?color=%233178C6", color: "#3178C6" },
-  { name: "Supabase", icon: "https://api.iconify.design/simple-icons/supabase.svg?color=%233ECF8E", color: "#3ECF8E" },
-  { name: "Node.js", icon: "https://api.iconify.design/simple-icons/nodedotjs.svg?color=%23339933", color: "#339933" },
-  { name: "Docker", icon: "https://api.iconify.design/simple-icons/docker.svg?color=%232496ED", color: "#2496ED" },
-  { name: "PostgreSQL", icon: "https://api.iconify.design/simple-icons/postgresql.svg?color=%234169E1", color: "#4169E1" },
-  { name: "Redis", icon: "https://api.iconify.design/simple-icons/redis.svg?color=%23DC382D", color: "#DC382D" },
-  { name: "LangChain", icon: "https://api.iconify.design/simple-icons/langchain.svg?color=%231C3C3C", color: "#1C3C3C" },
-  { name: "Vercel", icon: "https://api.iconify.design/simple-icons/vercel.svg?color=white", color: "#ffffff" },
+  { name: "Sage Intacct", icon: "https://api.iconify.design/simple-icons/sage.svg?color=%2300DC00", color: "#00DC00" },
+  { name: "QuickBooks", icon: "https://api.iconify.design/simple-icons/quickbooks.svg?color=%232CA01C", color: "#2CA01C" },
+  { name: "Microsoft Excel", icon: "https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23217346", color: "#217346" },
+  { name: "PowerPoint", icon: "https://api.iconify.design/simple-icons/microsoftpowerpoint.svg?color=%23B7472A", color: "#B7472A" },
+  { name: "Microsoft Office", icon: "https://api.iconify.design/simple-icons/microsoftoffice.svg?color=%23D83B01", color: "#D83B01" },
+  { name: "Xero", icon: "https://api.iconify.design/simple-icons/xero.svg?color=%2313B5EA", color: "#13B5EA" },
+  { name: "SAP", icon: "https://api.iconify.design/simple-icons/sap.svg?color=%230FAAFF", color: "#0FAAFF" },
+  { name: "Capium", icon: "https://api.iconify.design/simple-icons/stackbit.svg?color=%23F5A623", color: "#F5A623" },
+  { name: "Power BI", icon: "https://api.iconify.design/simple-icons/powerbi.svg?color=%23F2C811", color: "#F2C811" },
+  { name: "Tableau", icon: "https://api.iconify.design/simple-icons/tableau.svg?color=%23E97627", color: "#E97627" },
+  { name: "Oracle", icon: "https://api.iconify.design/simple-icons/oracle.svg?color=%23F80000", color: "#F80000" },
+  { name: "Stripe", icon: "https://api.iconify.design/simple-icons/stripe.svg?color=%23008CDD", color: "#008CDD" },
 ]
 
 export default function Home() {
@@ -50,8 +48,8 @@ export default function Home() {
       {/* Background Elements */}
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://upload.wikimedia.org/wikipedia/commons/e/ec/World_map_blank_without_borders.svg')] bg-no-repeat bg-center bg-cover opacity-[0.03] invert"></div>
-        <div className="absolute top-[-10%] right-[-10%] w-[300px] h-[300px] md:w-[600px] md:h-[600px] bg-indigo-500/10 rounded-full blur-[80px] md:blur-[120px]"></div>
-        <div className="absolute bottom-[-10%] left-[-10%] w-[300px] h-[300px] md:w-[600px] md:h-[600px] bg-purple-500/10 rounded-full blur-[80px] md:blur-[120px]"></div>
+        <div className="absolute top-[-10%] right-[-10%] w-[300px] h-[300px] md:w-[600px] md:h-[600px] bg-emerald-500/10 rounded-full blur-[80px] md:blur-[120px]"></div>
+        <div className="absolute bottom-[-10%] left-[-10%] w-[300px] h-[300px] md:w-[600px] md:h-[600px] bg-blue-500/10 rounded-full blur-[80px] md:blur-[120px]"></div>
       </div>
 
       {/* Main Content */}
@@ -64,14 +62,15 @@ export default function Home() {
               <ClockBadge />
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-2">
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-zinc-500">
-                  Hello, I&apos;m Rayyan.
+                  Hello, I&apos;m Umer.
                 </span>
               </h1>
-              <p className="text-lg sm:text-xl text-zinc-400 font-light">AI Engineer & Researcher</p>
+              <p className="text-lg sm:text-xl text-zinc-400 font-light">Senior Finance Associate · Ex-EY</p>
             </div>
             <p className="text-zinc-400 leading-relaxed max-w-lg text-base md:text-lg">
-              I build AI-powered products and intelligent automation systems. Currently engineering AI solutions at ClientAcquisition.io,
-              serving 2,000+ clients across 13+ industries. Passionate about LLM agents, deep learning, and turning complex problems into elegant solutions.
+              I deliver financial advisory, modeling, and reporting that helps businesses make better decisions.
+              Currently Senior Finance Associate at The Ijaz Group, leading projects across financial modeling,
+              valuation, due diligence, and Sage Intacct implementations.
             </p>
 
             {/* Social Links Component */}
@@ -82,8 +81,8 @@ export default function Home() {
 
           <div className="relative w-36 sm:w-44 md:w-56 shrink-0 glitch-wrapper">
             <Image
-              src="/IMG_1865.jpeg"
-              alt="Profile Photo"
+              src="/umer-hanif.jpeg"
+              alt="Umer Hanif"
               width={224}
               height={224}
               priority
@@ -106,88 +105,87 @@ export default function Home() {
         {/* Stats Row */}
         <section className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-16 md:mb-24 py-8 border-y border-zinc-800/50">
           <div className="flex flex-col gap-1 items-center sm:items-start text-center sm:text-left">
-            <div className="text-3xl font-bold text-white tabular-nums tracking-tight">2,000+</div>
+            <div className="text-3xl font-bold text-white tabular-nums tracking-tight">6+</div>
             <div className="text-sm text-zinc-500 font-mono">
-              Clients Impacted <span className="text-green-500 text-xs ml-1">(& growing)</span>
+              Years in Finance <span className="text-emerald-500 text-xs ml-1">(EY · Ijaz Group)</span>
             </div>
             <div className="w-full h-1.5 bg-zinc-800 rounded-full mt-2 overflow-hidden">
-              <div className="h-full bg-green-500 w-3/4 animate-pulse"></div>
+              <div className="h-full bg-emerald-500 w-3/4 animate-pulse"></div>
             </div>
           </div>
           <div className="flex flex-col gap-1 items-center sm:items-start text-center sm:text-left">
-            <div className="text-3xl font-bold text-white tabular-nums tracking-tight">10+</div>
-            <div className="text-sm text-zinc-500 font-mono">AI Products Built</div>
+            <div className="text-3xl font-bold text-white tabular-nums tracking-tight">20+</div>
+            <div className="text-sm text-zinc-500 font-mono">Engagements Delivered</div>
             <div className="flex gap-0.5 mt-2 justify-center sm:justify-start">
               {[40, 80, 100, 100, 100].map((opacity, i) => (
                 <div
                   key={i}
                   className={`w-3 h-3 rounded-sm`}
-                  style={{ backgroundColor: `rgba(34, 197, 94, ${opacity / 100})` }}
+                  style={{ backgroundColor: `rgba(16, 185, 129, ${opacity / 100})` }}
                 ></div>
               ))}
             </div>
           </div>
           <div className="flex flex-col gap-1 items-center sm:items-start text-center sm:text-left">
-            <div className="text-3xl font-bold text-white tabular-nums tracking-tight">40+</div>
-            <div className="text-sm text-zinc-500 font-mono">LLM Agent Tools</div>
-            <div className="mt-2 text-xs text-zinc-600 font-mono">@Muhammad-Rayyan-Mohsin</div>
+            <div className="text-3xl font-bold text-white tabular-nums tracking-tight">Sage</div>
+            <div className="text-sm text-zinc-500 font-mono">Intacct Certified Specialist</div>
+            <div className="mt-2 text-xs text-zinc-600 font-mono">+ AI Analytics for Auditors</div>
           </div>
         </section>
 
         {/* Featured Projects */}
         <section id="projects" className="mb-16 md:mb-24 space-y-8 scroll-mt-24">
           <div className="flex items-center justify-between mb-8">
-            <h2 className="text-2xl font-bold text-white">Featured Projects</h2>
+            <h2 className="text-2xl font-bold text-white">Selected Engagements</h2>
             <a
-              href="https://github.com/Muhammad-Rayyan-Mohsin"
+              href="https://www.linkedin.com/in/umerhanif-5b7ba1167"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-zinc-500 hover:text-white transition-colors flex items-center gap-1 group"
             >
-              View all <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              View profile <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </a>
           </div>
 
           <HorizontalScroll className="grid grid-flow-col auto-cols-[100%] sm:grid-flow-row sm:grid-cols-2 sm:auto-cols-auto gap-4 md:gap-6 overflow-x-auto sm:overflow-visible snap-x snap-mandatory sm:snap-none pb-4 sm:pb-0 scrollbar-hide">
             {[
               {
-                logo: "https://api.iconify.design/simple-icons/meta.svg?color=%231877F2",
-                title: "Meta Ads Manager",
-                badge: "Active",
-                stat: "40+ Tools",
-                statLabel: "LLM agent",
-                description: "Full-stack Facebook/Instagram ad management system powered by an LLM agent that autonomously creates campaigns, generates creatives, and optimizes performance via Meta Graph API.",
-                tags: ["OAuth + Redis", "Real-time Analytics"],
+                logo: "https://api.iconify.design/simple-icons/sage.svg?color=%2300DC00",
+                title: "Sage Intacct Implementation",
+                badge: "Specialist",
+                stat: "Cloud GL",
+                statLabel: "deployed",
+                description: "End-to-end Sage Intacct deployments for advisory clients — chart of accounts design, multi-entity consolidation, automated revenue recognition, and dashboards tailored to each client's reporting cadence.",
+                tags: ["Multi-entity", "Automated Reporting"],
+                borderColor: "border-emerald-500/20"
+              },
+              {
+                logo: "https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23217346",
+                title: "Financial Modeling & Valuation",
+                stat: "DCF · LBO",
+                statLabel: "models",
+                description: "Built three-statement models, DCF and comparable-company valuations, and scenario analyses to support due diligence, fundraising, and board-level investment decisions across multiple sectors.",
+                tags: ["3-Statement", "Sensitivity"],
                 borderColor: "border-blue-500/20"
               },
               {
-                logo: "https://api.iconify.design/simple-icons/maildotru.svg?color=%23FF6C37",
-                title: "Cold Email Engine",
-                stat: "177 Tests",
-                statLabel: "automated",
-                description: "Multi-step cold email campaign system with context-aware LLM agent, SMTP/OAuth sending, HMAC-signed tracking, IMAP reply detection with AI sentiment classification, and domain health verification.",
-                tags: ["SPF/DKIM/DMARC", "7 Tables"],
-                borderColor: "border-pink-500/20"
+                logo: "https://api.iconify.design/simple-icons/quickbooks.svg?color=%232CA01C",
+                title: "Bookkeeping & VAT (UK)",
+                stat: "QuickBooks",
+                statLabel: "+ Capium",
+                description: "Managed full-cycle bookkeeping for UK clients — bank reconciliations, sales/purchase invoicing, VAT return preparation and filing, and credit-card reconciliations using QuickBooks, Capium and Excel.",
+                tags: ["VAT Returns", "Reconciliations"],
+                borderColor: "border-green-500/20"
               },
               {
-                logo: "https://api.iconify.design/simple-icons/langchain.svg?color=%231C3C3C",
-                title: "CAIO Intelligence",
-                stat: "Next.js 16",
-                statLabel: "full-stack",
-                description: "Full-stack intelligence dashboard with Mastra AI agents, LangChain/LangGraph, and BullMQ pipelines for support ticket analysis, client health assessment, and automated risk reporting.",
-                tags: ["Mastra + LangGraph", "Turso DB"],
-                borderColor: "border-indigo-500/20"
-              },
-              {
-                logo: "https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F",
-                title: "Agent Memory",
-                badge: "Live",
-                stat: "Live Demo",
-                statLabel: "deployed",
-                link: "https://client-acquisition-assessment.vercel.app",
-                description: "Agentic research platform with autonomous AI agents that scrape Reddit, YouTube, and web sources. Features RAG-powered semantic search with OpenAI vector embeddings across past research.",
-                tags: ["GPT-4o-mini + RAG", "Supabase"],
-                borderColor: "border-emerald-500/20"
+                logo: "https://api.iconify.design/simple-icons/cashapp.svg?color=%2300C244",
+                title: "Fund Operations · ABL AMC",
+                badge: "Asset Mgmt",
+                stat: "Daily NAV",
+                statLabel: "production",
+                description: "Owned daily fund position, NAV review and trade processing for discretionary portfolios — RTGS settlements, redemption clearing through Asset Connect, and SLA-bound client reporting.",
+                tags: ["NAV · RTGS", "Client Reporting"],
+                borderColor: "border-cyan-500/20"
               }
             ].map((project, i) => (
               <div key={i} className="glass-card rounded-2xl overflow-hidden h-full snap-start">
@@ -198,18 +196,7 @@ export default function Home() {
                       <img src={project.logo} alt={project.title} width={32} height={32} className="w-8 h-8" />
                     </div>
                     <div className="flex flex-col items-end gap-1">
-                      {project.link ? (
-                        <a
-                          href={project.link}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-white font-semibold text-sm hover:text-green-400 transition-colors"
-                        >
-                          {project.stat}
-                        </a>
-                      ) : (
-                        <span className="text-white font-semibold text-sm">{project.stat}</span>
-                      )}
+                      <span className="text-white font-semibold text-sm">{project.stat}</span>
                       <span className="text-xs text-zinc-400">{project.statLabel}</span>
                     </div>
                   </div>
@@ -217,7 +204,7 @@ export default function Home() {
                     <h3 className="text-xl font-semibold text-white mb-2 flex items-center gap-2">
                       {project.title}
                       {project.badge && (
-                        <span className="px-2 py-0.5 rounded-full bg-green-500/10 text-green-400 text-[10px] font-medium border border-green-500/20">
+                        <span className="px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 text-[10px] font-medium border border-emerald-500/20">
                           {project.badge}
                         </span>
                       )}
@@ -239,48 +226,56 @@ export default function Home() {
 
         {/* Work Experience */}
         <section className="mb-16 md:mb-24">
-          <h2 className="text-sm font-semibold text-zinc-500 uppercase tracking-widest mb-6">Where I&apos;ve Built</h2>
+          <h2 className="text-sm font-semibold text-zinc-500 uppercase tracking-widest mb-6">Where I&apos;ve Worked</h2>
           <div className="bg-zinc-900/30 border border-zinc-800 rounded-2xl p-6 md:p-8">
             <div className="grid grid-cols-2 gap-3 md:gap-4">
               {[
                 {
-                  name: "ClientAcquisition.io",
-                  role: "AI Engineer",
-                  period: "Nov 2025 - Present",
-                  url: "https://www.clientacquisition.io",
-                  logo: "/6453280f3a337d2e8717dd67_258465176_861794221061942_1837736609236976146_n.webp"
+                  name: "The Ijaz Group",
+                  role: "Sr. Finance Associate",
+                  period: "Jun 2022 - Present",
+                  url: "#",
+                  logo: "/ijaz.svg",
+                  bg: "bg-zinc-900"
                 },
                 {
-                  name: "Remoto Co.",
-                  role: "AI Engineer",
-                  period: "Apr - Nov 2025",
-                  url: "https://remotoco.ai",
-                  logo: "/remoto_co_logo.jpeg"
+                  name: "ABL Asset Mgmt",
+                  role: "Account Executive",
+                  period: "Jul 2021 - Jun 2022",
+                  url: "https://www.ablfunds.com",
+                  logo: "/abl.png",
+                  bg: "bg-white"
                 },
                 {
-                  name: "LMKR",
-                  role: "AI Intern",
-                  period: "Jul - Sep 2024",
-                  url: "https://www.lmkr.com",
-                  logo: "/cropped-cropped-cropped-LMKR-Logo-1.png.webp"
+                  name: "EY",
+                  role: "Consultant",
+                  period: "Sep 2019 - Aug 2020",
+                  url: "https://www.ey.com",
+                  logo: "/ey.png",
+                  bg: "bg-white"
                 },
                 {
-                  name: "Bytewise",
-                  role: "AI Research Fellow",
-                  period: "Jun - Jul 2024",
-                  url: "https://www.bytewiseltd.com",
-                  logo: "/unnamed.jpg"
+                  name: "Allied Solutions",
+                  role: "Trainee Accountant",
+                  period: "Feb 2019 - Jul 2019",
+                  url: "#",
+                  initials: "AS",
+                  bg: "bg-gradient-to-br from-blue-600 to-blue-900"
                 }
               ].map((company, i) => (
                 <a
                   key={i}
                   href={company.url}
-                  target="_blank"
+                  target={company.url === "#" ? undefined : "_blank"}
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 sm:gap-4 p-2.5 sm:p-3 rounded-xl bg-zinc-800/30 border border-zinc-700/30 hover:border-zinc-600 transition-colors"
                 >
-                  <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-zinc-800/60 flex items-center justify-center border border-zinc-700/50 overflow-hidden shrink-0">
-                    <Image src={company.logo} alt={company.name} width={40} height={40} className="w-full h-full object-cover" />
+                  <div className={`w-8 h-8 sm:w-10 sm:h-10 rounded-full flex items-center justify-center border border-zinc-700/50 overflow-hidden shrink-0 ${company.bg}`}>
+                    {company.logo ? (
+                      <Image src={company.logo} alt={company.name} width={40} height={40} className="w-full h-full object-contain p-1" />
+                    ) : (
+                      <span className="text-white text-[10px] sm:text-xs font-bold tracking-tight">{company.initials}</span>
+                    )}
                   </div>
                   <div className="min-w-0">
                     <div className="text-white font-medium text-xs sm:text-sm truncate">{company.name}</div>
@@ -294,7 +289,7 @@ export default function Home() {
 
         {/* Tech Stack */}
         <section className="mb-16 md:mb-24">
-          <h2 className="text-sm font-semibold text-zinc-500 uppercase tracking-widest mb-6">Tech Stack & Tools</h2>
+          <h2 className="text-sm font-semibold text-zinc-500 uppercase tracking-widest mb-6">Tools & Platforms</h2>
           <TechCarousel techs={techStack} />
         </section>
 
@@ -302,12 +297,12 @@ export default function Home() {
         <section id="contact" className="border-t border-zinc-900 pt-12 pb-8 scroll-mt-24">
           <div className="flex flex-col items-center text-center gap-6">
             <div>
-              <h2 className="text-2xl font-bold text-white mb-2">Want to work together?</h2>
-              <p className="text-zinc-400">I&apos;m currently building AI products and open to new opportunities.</p>
+              <h2 className="text-2xl font-bold text-white mb-2">Let&apos;s work together</h2>
+              <p className="text-zinc-400">Open to advisory, fractional CFO, and finance transformation engagements.</p>
             </div>
             <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 w-full sm:w-auto">
               <a
-                href="/Muhammad_Rayyan_Mohsin_CV.pdf"
+                href="/Umer_Hanif_CV.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto px-8 py-2.5 rounded-lg border border-zinc-700 hover:bg-zinc-800 text-zinc-300 hover:text-white transition-colors text-sm font-medium flex items-center justify-center gap-2"
@@ -315,14 +310,14 @@ export default function Home() {
                 <FileText className="w-4 h-4" /> Read CV
               </a>
               <a
-                href="/Muhammad_Rayyan_Mohsin_CV.pdf"
-                download="Muhammad_Rayyan_Mohsin_CV.pdf"
+                href="/Umer_Hanif_CV.pdf"
+                download="Umer_Hanif_CV.pdf"
                 className="w-full sm:w-auto px-8 py-2.5 rounded-lg border border-zinc-700 hover:bg-zinc-800 text-zinc-300 hover:text-white transition-colors text-sm font-medium flex items-center justify-center gap-2"
               >
                 <Download className="w-4 h-4" /> Download CV
               </a>
               <a
-                href="mailto:mo.rayyan2002@gmail.com"
+                href="mailto:umeration@gmail.com"
                 className="w-full sm:w-auto px-8 py-2.5 rounded-lg bg-white text-black hover:bg-zinc-200 transition-colors text-sm font-medium flex items-center justify-center gap-2"
               >
                 <Send className="w-4 h-4" /> Contact Me

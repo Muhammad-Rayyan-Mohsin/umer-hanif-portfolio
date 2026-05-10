@@ -34,7 +34,7 @@ export function NavDock() {
           onClick={() => scrollTo("#projects")}
           className="px-3 py-1.5 sm:px-4 sm:py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 text-xs sm:text-sm font-medium transition-all cursor-pointer"
         >
-          Projects
+          Work
         </button>
         <button
           onClick={() => scrollTo("#contact")}
@@ -43,7 +43,7 @@ export function NavDock() {
           Contact
         </button>
         <a
-          href="mailto:mo.rayyan2002@gmail.com"
+          href="mailto:umeration@gmail.com"
           aria-label="Send email"
           className="w-8 h-8 sm:w-9 sm:h-9 flex items-center justify-center rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all"
         >
