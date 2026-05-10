@@ -16,11 +16,11 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Umer Hanif - Senior Finance Associate | Sage Intacct Specialist | Ex-EY",
-  description: "Senior Finance Associate at The Ijaz Group. Financial modeling, valuation, due diligence and Sage Intacct implementations. Ex-EY consultant based in Lahore.",
+  title: "Muhammad Umer Hanif - Bookkeeping & Accounting Professional | Remote for US & Canadian Businesses",
+  description: "7+ years of bookkeeping, payroll, and financial reporting for US, Canadian, UK and AU businesses. QuickBooks, Xero, Sage Intacct certified. Available remotely with EST & PST overlap.",
   openGraph: {
-    title: "Umer Hanif - Senior Finance Associate",
-    description: "Financial advisory, modeling, and Sage Intacct implementations. 6+ years across The Ijaz Group, ABL Asset Management and EY.",
+    title: "Muhammad Umer Hanif - Bookkeeping & Accounting Professional",
+    description: "Remote bookkeeping, payroll, and month-end close. 7+ years across The Ijaz Group, ABL Asset Management and EY. QuickBooks, Xero, Sage Intacct.",
     type: "website",
   },
 };

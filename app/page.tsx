@@ -10,7 +10,7 @@ const socials = [
   {
     name: "LinkedIn",
     image: "https://api.iconify.design/simple-icons/linkedin.svg?color=%230A66C2",
-    url: "https://www.linkedin.com/in/umerhanif-5b7ba1167",
+    url: "https://www.linkedin.com/in/umer-hanif-5b7ba1167",
     color: "#0A66C2"
   },
   {
@@ -22,24 +22,26 @@ const socials = [
   {
     name: "Phone",
     image: "https://api.iconify.design/simple-icons/whatsapp.svg?color=%2325D366",
-    url: "tel:+923136749986",
+    url: "tel:+923349895699",
     color: "#25D366"
   },
 ]
 
 const techStack = [
-  { name: "Sage Intacct", icon: "https://api.iconify.design/simple-icons/sage.svg?color=%2300DC00", color: "#00DC00" },
   { name: "QuickBooks", icon: "https://api.iconify.design/simple-icons/quickbooks.svg?color=%232CA01C", color: "#2CA01C" },
-  { name: "Microsoft Excel", icon: "https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23217346", color: "#217346" },
-  { name: "PowerPoint", icon: "https://api.iconify.design/simple-icons/microsoftpowerpoint.svg?color=%23B7472A", color: "#B7472A" },
-  { name: "Microsoft Office", icon: "https://api.iconify.design/simple-icons/microsoftoffice.svg?color=%23D83B01", color: "#D83B01" },
   { name: "Xero", icon: "https://api.iconify.design/simple-icons/xero.svg?color=%2313B5EA", color: "#13B5EA" },
-  { name: "SAP", icon: "https://api.iconify.design/simple-icons/sap.svg?color=%230FAAFF", color: "#0FAAFF" },
-  { name: "Capium", icon: "https://api.iconify.design/simple-icons/stackbit.svg?color=%23F5A623", color: "#F5A623" },
+  { name: "Sage Intacct", icon: "https://api.iconify.design/simple-icons/sage.svg?color=%2300DC00", color: "#00DC00" },
+  { name: "Microsoft Excel", icon: "https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23217346", color: "#217346" },
   { name: "Power BI", icon: "https://api.iconify.design/simple-icons/powerbi.svg?color=%23F2C811", color: "#F2C811" },
-  { name: "Tableau", icon: "https://api.iconify.design/simple-icons/tableau.svg?color=%23E97627", color: "#E97627" },
-  { name: "Oracle", icon: "https://api.iconify.design/simple-icons/oracle.svg?color=%23F80000", color: "#F80000" },
-  { name: "Stripe", icon: "https://api.iconify.design/simple-icons/stripe.svg?color=%23008CDD", color: "#008CDD" },
+  { name: "Google Sheets", icon: "https://api.iconify.design/simple-icons/googlesheets.svg?color=%2334A853", color: "#34A853" },
+  { name: "ADP", icon: "https://api.iconify.design/simple-icons/adp.svg?color=%23D0271D", color: "#D0271D" },
+  { name: "Gusto", icon: "https://api.iconify.design/simple-icons/gusto.svg?color=%23F45D48", color: "#F45D48" },
+  { name: "Bill.com", icon: "https://api.iconify.design/simple-icons/bill.svg?color=%23ED2024", color: "#ED2024" },
+  { name: "Expensify", icon: "https://api.iconify.design/simple-icons/expensify.svg?color=%2303D47C", color: "#03D47C" },
+  { name: "Hubdoc", icon: "https://api.iconify.design/simple-icons/stackbit.svg?color=%2300A0DC", color: "#00A0DC" },
+  { name: "Dext", icon: "https://api.iconify.design/simple-icons/databricks.svg?color=%23FF6B35", color: "#FF6B35" },
+  { name: "Slack", icon: "https://api.iconify.design/simple-icons/slack.svg?color=%234A154B", color: "#4A154B" },
+  { name: "Microsoft 365", icon: "https://api.iconify.design/simple-icons/microsoftoffice.svg?color=%23D83B01", color: "#D83B01" },
 ]
 
 export default function Home() {
@@ -65,12 +67,12 @@ export default function Home() {
                   Hello, I&apos;m Umer.
                 </span>
               </h1>
-              <p className="text-lg sm:text-xl text-zinc-400 font-light">Senior Finance Associate · Ex-EY</p>
+              <p className="text-lg sm:text-xl text-zinc-400 font-light">Bookkeeping & Accounting Professional · Ex-EY</p>
             </div>
             <p className="text-zinc-400 leading-relaxed max-w-lg text-base md:text-lg">
-              I deliver financial advisory, modeling, and reporting that helps businesses make better decisions.
-              Currently Senior Finance Associate at The Ijaz Group, leading projects across financial modeling,
-              valuation, due diligence, and Sage Intacct implementations.
+              Remote bookkeeping, payroll, and month-end close for US and Canadian businesses.
+              7+ years across QuickBooks, Xero, and Sage Intacct — keeping books clean, payroll on time,
+              and financials decision-ready. Available with EST and PST overlap hours.
             </p>
 
             {/* Social Links Component */}
@@ -105,17 +107,17 @@ export default function Home() {
         {/* Stats Row */}
         <section className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-16 md:mb-24 py-8 border-y border-zinc-800/50">
           <div className="flex flex-col gap-1 items-center sm:items-start text-center sm:text-left">
-            <div className="text-3xl font-bold text-white tabular-nums tracking-tight">6+</div>
+            <div className="text-3xl font-bold text-white tabular-nums tracking-tight">7+</div>
             <div className="text-sm text-zinc-500 font-mono">
               Years in Finance <span className="text-emerald-500 text-xs ml-1">(EY · Ijaz Group)</span>
             </div>
             <div className="w-full h-1.5 bg-zinc-800 rounded-full mt-2 overflow-hidden">
-              <div className="h-full bg-emerald-500 w-3/4 animate-pulse"></div>
+              <div className="h-full bg-emerald-500 w-4/5 animate-pulse"></div>
             </div>
           </div>
           <div className="flex flex-col gap-1 items-center sm:items-start text-center sm:text-left">
-            <div className="text-3xl font-bold text-white tabular-nums tracking-tight">20+</div>
-            <div className="text-sm text-zinc-500 font-mono">Engagements Delivered</div>
+            <div className="text-3xl font-bold text-white tabular-nums tracking-tight">50+</div>
+            <div className="text-sm text-zinc-500 font-mono">Payroll Cycles Run</div>
             <div className="flex gap-0.5 mt-2 justify-center sm:justify-start">
               {[40, 80, 100, 100, 100].map((opacity, i) => (
                 <div
@@ -128,17 +130,17 @@ export default function Home() {
           </div>
           <div className="flex flex-col gap-1 items-center sm:items-start text-center sm:text-left">
             <div className="text-3xl font-bold text-white tabular-nums tracking-tight">Sage</div>
-            <div className="text-sm text-zinc-500 font-mono">Intacct Certified Specialist</div>
-            <div className="mt-2 text-xs text-zinc-600 font-mono">+ AI Analytics for Auditors</div>
+            <div className="text-sm text-zinc-500 font-mono">Intacct Certified Consultant</div>
+            <div className="mt-2 text-xs text-zinc-600 font-mono">+ AI Data Analytics · LUMS CES</div>
           </div>
         </section>
 
         {/* Featured Projects */}
         <section id="projects" className="mb-16 md:mb-24 space-y-8 scroll-mt-24">
           <div className="flex items-center justify-between mb-8">
-            <h2 className="text-2xl font-bold text-white">Selected Engagements</h2>
+            <h2 className="text-2xl font-bold text-white">Services & Engagements</h2>
             <a
-              href="https://www.linkedin.com/in/umerhanif-5b7ba1167"
+              href="https://www.linkedin.com/in/umer-hanif-5b7ba1167"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-zinc-500 hover:text-white transition-colors flex items-center gap-1 group"
@@ -150,42 +152,42 @@ export default function Home() {
           <HorizontalScroll className="grid grid-flow-col auto-cols-[100%] sm:grid-flow-row sm:grid-cols-2 sm:auto-cols-auto gap-4 md:gap-6 overflow-x-auto sm:overflow-visible snap-x snap-mandatory sm:snap-none pb-4 sm:pb-0 scrollbar-hide">
             {[
               {
-                logo: "https://api.iconify.design/simple-icons/sage.svg?color=%2300DC00",
-                title: "Sage Intacct Implementation",
-                badge: "Specialist",
-                stat: "Cloud GL",
-                statLabel: "deployed",
-                description: "End-to-end Sage Intacct deployments for advisory clients — chart of accounts design, multi-entity consolidation, automated revenue recognition, and dashboards tailored to each client's reporting cadence.",
-                tags: ["Multi-entity", "Automated Reporting"],
+                logo: "https://api.iconify.design/simple-icons/quickbooks.svg?color=%232CA01C",
+                title: "Monthly Bookkeeping & Reconciliations",
+                badge: "Core Service",
+                stat: "QB · Xero",
+                statLabel: "ledger ops",
+                description: "Full-cycle monthly bookkeeping for US, Canadian, and UK clients — daily transaction recording, bank and credit-card reconciliations, AP/AR management, and clean audit-ready books closed on time, every month.",
+                tags: ["Recs · AP/AR", "Audit-Ready"],
                 borderColor: "border-emerald-500/20"
               },
               {
-                logo: "https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23217346",
-                title: "Financial Modeling & Valuation",
-                stat: "DCF · LBO",
-                statLabel: "models",
-                description: "Built three-statement models, DCF and comparable-company valuations, and scenario analyses to support due diligence, fundraising, and board-level investment decisions across multiple sectors.",
-                tags: ["3-Statement", "Sensitivity"],
-                borderColor: "border-blue-500/20"
+                logo: "https://api.iconify.design/simple-icons/adp.svg?color=%23D0271D",
+                title: "Payroll Processing",
+                stat: "50+",
+                statLabel: "employees",
+                description: "End-to-end payroll for 50+ employees including tax withholdings, statutory deductions, and on-time disbursements. Hands-on with ADP, Gusto, and in-platform payroll across multi-entity organizations.",
+                tags: ["ADP · Gusto", "Multi-Entity"],
+                borderColor: "border-red-500/20"
               },
               {
-                logo: "https://api.iconify.design/simple-icons/quickbooks.svg?color=%232CA01C",
-                title: "Bookkeeping & VAT (UK)",
-                stat: "QuickBooks",
-                statLabel: "+ Capium",
-                description: "Managed full-cycle bookkeeping for UK clients — bank reconciliations, sales/purchase invoicing, VAT return preparation and filing, and credit-card reconciliations using QuickBooks, Capium and Excel.",
-                tags: ["VAT Returns", "Reconciliations"],
+                logo: "https://api.iconify.design/simple-icons/sage.svg?color=%2300DC00",
+                title: "Month-End Close & Financials",
+                badge: "Sage Intacct",
+                stat: "Close",
+                statLabel: "+ reporting",
+                description: "Lead month-end and year-end close for multi-entity organizations — accruals, reconciliations, consolidated financial statements, and KPI dashboards delivered to leadership with clear, decision-ready commentary.",
+                tags: ["Multi-Entity", "KPI Dashboards"],
                 borderColor: "border-green-500/20"
               },
               {
-                logo: "https://api.iconify.design/simple-icons/cashapp.svg?color=%2300C244",
-                title: "Fund Operations · ABL AMC",
-                badge: "Asset Mgmt",
-                stat: "Daily NAV",
-                statLabel: "production",
-                description: "Owned daily fund position, NAV review and trade processing for discretionary portfolios — RTGS settlements, redemption clearing through Asset Connect, and SLA-bound client reporting.",
-                tags: ["NAV · RTGS", "Client Reporting"],
-                borderColor: "border-cyan-500/20"
+                logo: "https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23217346",
+                title: "Budgeting & Variance Reporting",
+                stat: "Budgets",
+                statLabel: "+ KPIs",
+                description: "Build and maintain rolling budgets, variance reports, and profitability analysis by client, department, and service line — surfacing margin risks and cost-saving opportunities for non-financial stakeholders.",
+                tags: ["Rolling Budgets", "Profitability"],
+                borderColor: "border-blue-500/20"
               }
             ].map((project, i) => (
               <div key={i} className="glass-card rounded-2xl overflow-hidden h-full snap-start">
@@ -233,34 +235,50 @@ export default function Home() {
                 {
                   name: "The Ijaz Group",
                   role: "Sr. Finance Associate",
-                  period: "Jun 2022 - Present",
+                  period: "Jan 2025 - Present",
                   url: "#",
                   logo: "/ijaz.svg",
                   bg: "bg-zinc-900"
                 },
                 {
                   name: "ABL Asset Mgmt",
-                  role: "Account Executive",
+                  role: "Accounts Executive",
                   period: "Jul 2021 - Jun 2022",
                   url: "https://www.ablfunds.com",
                   logo: "/abl.png",
                   bg: "bg-white"
                 },
                 {
-                  name: "EY",
-                  role: "Consultant",
-                  period: "Sep 2019 - Aug 2020",
+                  name: "Fundo Loans (AU)",
+                  role: "Credit Analyst",
+                  period: "Aug 2020 - Feb 2021",
+                  url: "#",
+                  initials: "FL",
+                  bg: "bg-gradient-to-br from-orange-500 to-red-700"
+                },
+                {
+                  name: "EY Ford Rhodes",
+                  role: "Consultant · Advisory",
+                  period: "Sep 2019 - Jul 2020",
                   url: "https://www.ey.com",
                   logo: "/ey.png",
                   bg: "bg-white"
                 },
                 {
-                  name: "Allied Solutions",
+                  name: "Allied Solutions (UK)",
                   role: "Trainee Accountant",
-                  period: "Feb 2019 - Jul 2019",
+                  period: "Jan 2019 - Jun 2019",
                   url: "#",
                   initials: "AS",
                   bg: "bg-gradient-to-br from-blue-600 to-blue-900"
+                },
+                {
+                  name: "EY Ford Rhodes",
+                  role: "Audit Intern",
+                  period: "Aug 2018 - Oct 2018",
+                  url: "https://www.ey.com",
+                  logo: "/ey.png",
+                  bg: "bg-white"
                 }
               ].map((company, i) => (
                 <a
@@ -298,11 +316,11 @@ export default function Home() {
           <div className="flex flex-col items-center text-center gap-6">
             <div>
               <h2 className="text-2xl font-bold text-white mb-2">Let&apos;s work together</h2>
-              <p className="text-zinc-400">Open to advisory, fractional CFO, and finance transformation engagements.</p>
+              <p className="text-zinc-400">Available remotely for US and Canadian businesses — bookkeeping, payroll, and month-end close engagements.</p>
             </div>
             <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 w-full sm:w-auto">
               <a
-                href="/Umer_Hanif_CV.pdf"
+                href="/Muhammad_Umer_Hanif_CV.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto px-8 py-2.5 rounded-lg border border-zinc-700 hover:bg-zinc-800 text-zinc-300 hover:text-white transition-colors text-sm font-medium flex items-center justify-center gap-2"
@@ -310,8 +328,8 @@ export default function Home() {
                 <FileText className="w-4 h-4" /> Read CV
               </a>
               <a
-                href="/Umer_Hanif_CV.pdf"
-                download="Umer_Hanif_CV.pdf"
+                href="/Muhammad_Umer_Hanif_CV.pdf"
+                download="Muhammad_Umer_Hanif_CV.pdf"
                 className="w-full sm:w-auto px-8 py-2.5 rounded-lg border border-zinc-700 hover:bg-zinc-800 text-zinc-300 hover:text-white transition-colors text-sm font-medium flex items-center justify-center gap-2"
               >
                 <Download className="w-4 h-4" /> Download CV
