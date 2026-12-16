@@ -10,7 +10,7 @@ interface TechCarouselProps {
 
 function TechIcon({ tech }: { tech: TechItem }) {
   return (
-    <div className="flex flex-col items-center gap-2 px-4 sm:px-6 md:px-8 shrink-0 opacity-60 grayscale hover:grayscale-0 hover:opacity-100 transition-[filter,opacity] duration-500 cursor-pointer">
+    <div className="flex flex-col items-center gap-2 px-4 sm:px-6 md:px-8 shrink-0 opacity-80">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={tech.icon}
@@ -20,7 +20,7 @@ function TechIcon({ tech }: { tech: TechItem }) {
         className="w-8 h-8 sm:w-10 sm:h-10"
         loading="lazy"
       />
-      <span className="text-[10px] sm:text-xs text-zinc-500 font-medium whitespace-nowrap">{tech.name}</span>
+      <span className="text-xs text-zinc-400 font-medium whitespace-nowrap">{tech.name}</span>
     </div>
   )
 }

@@ -4,7 +4,6 @@ import { SocialLinks } from "@/components/ui/social-links"
 import { TechCarousel } from "@/components/ui/tech-carousel"
 import { ClockBadge } from "@/components/ui/clock-badge"
 import { NavDock } from "@/components/ui/nav-dock"
-import { HorizontalScroll } from "@/components/ui/horizontal-scroll"
 
 const socials = [
   {
@@ -20,9 +19,9 @@ const socials = [
     color: "#EA4335"
   },
   {
-    name: "Phone",
+    name: "WhatsApp",
     image: "https://api.iconify.design/simple-icons/whatsapp.svg?color=%2325D366",
-    url: "tel:+923349895699",
+    url: "https://wa.me/923349895699",
     color: "#25D366"
   },
 ]
@@ -36,10 +35,7 @@ const techStack = [
   { name: "Google Sheets", icon: "https://api.iconify.design/simple-icons/googlesheets.svg?color=%2334A853", color: "#34A853" },
   { name: "ADP", icon: "https://api.iconify.design/simple-icons/adp.svg?color=%23D0271D", color: "#D0271D" },
   { name: "Gusto", icon: "https://api.iconify.design/simple-icons/gusto.svg?color=%23F45D48", color: "#F45D48" },
-  { name: "Bill.com", icon: "https://api.iconify.design/simple-icons/bill.svg?color=%23ED2024", color: "#ED2024" },
   { name: "Expensify", icon: "https://api.iconify.design/simple-icons/expensify.svg?color=%2303D47C", color: "#03D47C" },
-  { name: "Hubdoc", icon: "https://api.iconify.design/simple-icons/stackbit.svg?color=%2300A0DC", color: "#00A0DC" },
-  { name: "Dext", icon: "https://api.iconify.design/simple-icons/databricks.svg?color=%23FF6B35", color: "#FF6B35" },
   { name: "Slack", icon: "https://api.iconify.design/simple-icons/slack.svg?color=%234A154B", color: "#4A154B" },
   { name: "Microsoft 365", icon: "https://api.iconify.design/simple-icons/microsoftoffice.svg?color=%23D83B01", color: "#D83B01" },
 ]
@@ -63,11 +59,11 @@ export default function Home() {
             <div className="space-y-2">
               <ClockBadge />
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-2">
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-zinc-500">
-                  Hello, I&apos;m Umer.
-                </span>
+                Hello, I&apos;m Umer.
               </h1>
-              <p className="text-lg sm:text-xl text-zinc-400 font-light">Bookkeeping & Accounting Professional · Ex-EY</p>
+              <p className="text-lg sm:text-xl text-zinc-300 text-balance">
+                Bookkeeping & Accounting Professional, <span className="whitespace-nowrap">ex-EY</span>
+              </p>
             </div>
             <p className="text-zinc-400 leading-relaxed max-w-lg text-base md:text-lg">
               Remote bookkeeping, payroll, and month-end close for US and Canadian businesses.
@@ -105,40 +101,24 @@ export default function Home() {
         </header>
 
         {/* Stats Row */}
-        <section className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-16 md:mb-24 py-8 border-y border-zinc-800/50">
-          <div className="flex flex-col gap-1 items-center sm:items-start text-center sm:text-left">
-            <div className="text-3xl font-bold text-white tabular-nums tracking-tight">7+</div>
-            <div className="text-sm text-zinc-500 font-mono">
-              Years in Finance <span className="text-emerald-500 text-xs ml-1">(EY · Ijaz Group)</span>
+        <section className="grid grid-cols-1 sm:grid-cols-3 gap-8 sm:gap-6 mb-16 md:mb-24 py-8 border-y border-zinc-800/50">
+          {[
+            { value: "7+", label: "Years in finance", detail: "EY, ABL, The Ijaz Group" },
+            { value: "50+", label: "Employees on payroll", detail: "Multi-entity, ADP and Gusto" },
+            { value: "Sage", label: "Intacct Certified Consultant", detail: "AI Data Analytics, LUMS CES" },
+          ].map((stat) => (
+            <div key={stat.label} className="flex flex-col gap-1 items-center sm:items-start text-center sm:text-left">
+              <div className="text-3xl font-bold text-white tabular-nums tracking-tight">{stat.value}</div>
+              <div className="text-sm text-zinc-300">{stat.label}</div>
+              <div className="text-xs text-zinc-500">{stat.detail}</div>
             </div>
-            <div className="w-full h-1.5 bg-zinc-800 rounded-full mt-2 overflow-hidden">
-              <div className="h-full bg-emerald-500 w-4/5 animate-pulse"></div>
-            </div>
-          </div>
-          <div className="flex flex-col gap-1 items-center sm:items-start text-center sm:text-left">
-            <div className="text-3xl font-bold text-white tabular-nums tracking-tight">50+</div>
-            <div className="text-sm text-zinc-500 font-mono">Payroll Cycles Run</div>
-            <div className="flex gap-0.5 mt-2 justify-center sm:justify-start">
-              {[40, 80, 100, 100, 100].map((opacity, i) => (
-                <div
-                  key={i}
-                  className={`w-3 h-3 rounded-sm`}
-                  style={{ backgroundColor: `rgba(16, 185, 129, ${opacity / 100})` }}
-                ></div>
-              ))}
-            </div>
-          </div>
-          <div className="flex flex-col gap-1 items-center sm:items-start text-center sm:text-left">
-            <div className="text-3xl font-bold text-white tabular-nums tracking-tight">Sage</div>
-            <div className="text-sm text-zinc-500 font-mono">Intacct Certified Consultant</div>
-            <div className="mt-2 text-xs text-zinc-600 font-mono">+ AI Data Analytics · LUMS CES</div>
-          </div>
+          ))}
         </section>
 
         {/* Featured Projects */}
-        <section id="projects" className="mb-16 md:mb-24 space-y-8 scroll-mt-24">
+        <section id="projects" className="mb-16 md:mb-24 scroll-mt-24">
           <div className="flex items-center justify-between mb-8">
-            <h2 className="text-2xl font-bold text-white">Services & Engagements</h2>
+            <h2 className="text-2xl font-bold text-white">Services</h2>
             <a
               href="https://www.linkedin.com/in/umer-hanif-5b7ba1167"
               target="_blank"
@@ -149,93 +129,64 @@ export default function Home() {
             </a>
           </div>
 
-          <HorizontalScroll className="grid grid-flow-col auto-cols-[100%] sm:grid-flow-row sm:grid-cols-2 sm:auto-cols-auto gap-4 md:gap-6 overflow-x-auto sm:overflow-visible snap-x snap-mandatory sm:snap-none pb-4 sm:pb-0 scrollbar-hide">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6">
             {[
               {
                 logo: "https://api.iconify.design/simple-icons/quickbooks.svg?color=%232CA01C",
                 title: "Monthly Bookkeeping & Reconciliations",
-                badge: "Core Service",
-                stat: "QB · Xero",
-                statLabel: "ledger ops",
                 description: "Full-cycle monthly bookkeeping for US, Canadian, and UK clients — daily transaction recording, bank and credit-card reconciliations, AP/AR management, and clean audit-ready books closed on time, every month.",
                 tags: ["Recs · AP/AR", "Audit-Ready"],
-                borderColor: "border-emerald-500/20"
               },
               {
                 logo: "https://api.iconify.design/simple-icons/adp.svg?color=%23D0271D",
                 title: "Payroll Processing",
-                stat: "50+",
-                statLabel: "employees",
                 description: "End-to-end payroll for 50+ employees including tax withholdings, statutory deductions, and on-time disbursements. Hands-on with ADP, Gusto, and in-platform payroll across multi-entity organizations.",
                 tags: ["ADP · Gusto", "Multi-Entity"],
-                borderColor: "border-red-500/20"
               },
               {
                 logo: "https://api.iconify.design/simple-icons/sage.svg?color=%2300DC00",
                 title: "Month-End Close & Financials",
-                badge: "Sage Intacct",
-                stat: "Close",
-                statLabel: "+ reporting",
                 description: "Lead month-end and year-end close for multi-entity organizations — accruals, reconciliations, consolidated financial statements, and KPI dashboards delivered to leadership with clear, decision-ready commentary.",
                 tags: ["Multi-Entity", "KPI Dashboards"],
-                borderColor: "border-green-500/20"
               },
               {
                 logo: "https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23217346",
                 title: "Budgeting & Variance Reporting",
-                stat: "Budgets",
-                statLabel: "+ KPIs",
                 description: "Build and maintain rolling budgets, variance reports, and profitability analysis by client, department, and service line — surfacing margin risks and cost-saving opportunities for non-financial stakeholders.",
                 tags: ["Rolling Budgets", "Profitability"],
-                borderColor: "border-blue-500/20"
               }
-            ].map((project, i) => (
-              <div key={i} className="glass-card rounded-2xl overflow-hidden h-full snap-start">
+            ].map((service) => (
+              <div key={service.title} className="glass-card rounded-2xl overflow-hidden h-full">
                 <div className="p-6 flex flex-col h-full">
-                  <div className="flex items-start justify-between mb-5">
-                    <div className={`w-14 h-14 rounded-xl glass-card-icon flex items-center justify-center border ${project.borderColor}`}>
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={project.logo} alt={project.title} width={32} height={32} className="w-8 h-8" />
-                    </div>
-                    <div className="flex flex-col items-end gap-1">
-                      <span className="text-white font-semibold text-sm">{project.stat}</span>
-                      <span className="text-xs text-zinc-400">{project.statLabel}</span>
-                    </div>
+                  <div className="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center mb-5">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={service.logo} alt="" width={28} height={28} className="w-7 h-7" />
                   </div>
                   <div className="flex-grow mb-4">
-                    <h3 className="text-xl font-semibold text-white mb-2 flex items-center gap-2">
-                      {project.title}
-                      {project.badge && (
-                        <span className="px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 text-[10px] font-medium border border-emerald-500/20">
-                          {project.badge}
-                        </span>
-                      )}
-                    </h3>
-                    <p className="text-zinc-400 text-sm leading-relaxed">
-                      {project.description}
-                    </p>
+                    <h3 className="text-lg font-semibold text-white mb-2">{service.title}</h3>
+                    <p className="text-zinc-400 text-sm leading-relaxed">{service.description}</p>
                   </div>
-                  <div className="flex items-center gap-4 text-xs text-zinc-500 font-mono border-t border-zinc-700/50 pt-4">
-                    {project.tags.map((tag, j) => (
-                      <span key={j}>{tag}</span>
+                  <div className="flex items-center gap-4 text-xs text-zinc-500 border-t border-zinc-700/50 pt-4">
+                    {service.tags.map((tag) => (
+                      <span key={tag}>{tag}</span>
                     ))}
                   </div>
                 </div>
               </div>
             ))}
-          </HorizontalScroll>
+          </div>
         </section>
 
         {/* Work Experience */}
         <section className="mb-16 md:mb-24">
-          <h2 className="text-sm font-semibold text-zinc-500 uppercase tracking-widest mb-6">Where I&apos;ve Worked</h2>
-          <div className="bg-zinc-900/30 border border-zinc-800 rounded-2xl p-6 md:p-8">
-            <div className="grid grid-cols-2 gap-3 md:gap-4">
+          <h2 className="text-2xl font-bold text-white mb-8">Where I&apos;ve Worked</h2>
+          <div className="bg-zinc-900/30 border border-zinc-800 rounded-2xl p-4 sm:p-6 md:p-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 md:gap-4">
               {[
                 {
                   name: "The Ijaz Group",
                   role: "Sr. Finance Associate",
-                  period: "Jan 2025 - Present",
+                  period: "Jan 2025 – Present",
                   url: "#",
                   logo: "/ijaz.svg",
                   bg: "bg-zinc-900"
@@ -243,7 +194,7 @@ export default function Home() {
                 {
                   name: "ABL Asset Mgmt",
                   role: "Accounts Executive",
-                  period: "Jul 2021 - Jun 2022",
+                  period: "Jul 2021 – Jun 2022",
                   url: "https://www.ablfunds.com",
                   logo: "/abl.png",
                   bg: "bg-white"
@@ -251,15 +202,15 @@ export default function Home() {
                 {
                   name: "Fundo Loans (AU)",
                   role: "Credit Analyst",
-                  period: "Aug 2020 - Feb 2021",
+                  period: "Aug 2020 – Feb 2021",
                   url: "#",
                   initials: "FL",
                   bg: "bg-gradient-to-br from-orange-500 to-red-700"
                 },
                 {
                   name: "EY Ford Rhodes",
-                  role: "Consultant · Advisory",
-                  period: "Sep 2019 - Jul 2020",
+                  role: "Advisory Consultant",
+                  period: "Sep 2019 – Jul 2020",
                   url: "https://www.ey.com",
                   logo: "/ey.png",
                   bg: "bg-white"
@@ -267,7 +218,7 @@ export default function Home() {
                 {
                   name: "Allied Solutions (UK)",
                   role: "Trainee Accountant",
-                  period: "Jan 2019 - Jun 2019",
+                  period: "Jan 2019 – Jun 2019",
                   url: "#",
                   initials: "AS",
                   bg: "bg-gradient-to-br from-blue-600 to-blue-900"
@@ -275,18 +226,18 @@ export default function Home() {
                 {
                   name: "EY Ford Rhodes",
                   role: "Audit Intern",
-                  period: "Aug 2018 - Oct 2018",
+                  period: "Aug 2018 – Oct 2018",
                   url: "https://www.ey.com",
                   logo: "/ey.png",
                   bg: "bg-white"
                 }
-              ].map((company, i) => (
-                <a
+              ].map((company, i) => {
+                const Tag = company.url === "#" ? "div" : "a"
+                return (
+                <Tag
                   key={i}
-                  href={company.url}
-                  target={company.url === "#" ? undefined : "_blank"}
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 sm:gap-4 p-2.5 sm:p-3 rounded-xl bg-zinc-800/30 border border-zinc-700/30 hover:border-zinc-600 transition-colors"
+                  {...(Tag === "a" ? { href: company.url, target: "_blank", rel: "noopener noreferrer" } : {})}
+                  className={`flex items-center gap-3 sm:gap-4 p-3 rounded-xl bg-zinc-800/30 border border-zinc-700/30 transition-colors ${Tag === "a" ? "hover:border-zinc-600" : ""}`}
                 >
                   <div className={`w-8 h-8 sm:w-10 sm:h-10 rounded-full flex items-center justify-center border border-zinc-700/50 overflow-hidden shrink-0 ${company.bg}`}>
                     {company.logo ? (
@@ -296,18 +247,20 @@ export default function Home() {
                     )}
                   </div>
                   <div className="min-w-0">
-                    <div className="text-white font-medium text-xs sm:text-sm truncate">{company.name}</div>
-                    <div className="text-[10px] sm:text-xs text-zinc-500 truncate">{company.role} · {company.period}</div>
+                    <div className="text-white font-medium text-sm truncate">{company.name}</div>
+                    <div className="text-xs text-zinc-400 truncate">{company.role}</div>
+                    <div className="text-xs text-zinc-500 tabular-nums">{company.period}</div>
                   </div>
-                </a>
-              ))}
+                </Tag>
+                )
+              })}
             </div>
           </div>
         </section>
 
         {/* Tech Stack */}
         <section className="mb-16 md:mb-24">
-          <h2 className="text-sm font-semibold text-zinc-500 uppercase tracking-widest mb-6">Tools & Platforms</h2>
+          <h2 className="text-2xl font-bold text-white mb-8">Tools & Platforms</h2>
           <TechCarousel techs={techStack} />
         </section>
 
@@ -316,7 +269,7 @@ export default function Home() {
           <div className="flex flex-col items-center text-center gap-6">
             <div>
               <h2 className="text-2xl font-bold text-white mb-2">Let&apos;s work together</h2>
-              <p className="text-zinc-400">Available remotely for US and Canadian businesses — bookkeeping, payroll, and month-end close engagements.</p>
+              <p className="text-zinc-400 text-balance">Available remotely for US and Canadian businesses: bookkeeping, payroll, and month-end close.</p>
             </div>
             <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 w-full sm:w-auto">
               <a
