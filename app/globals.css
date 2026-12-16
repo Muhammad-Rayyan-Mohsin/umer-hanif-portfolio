@@ -168,20 +168,6 @@
   }
 }
 
-.glass-card-icon {
-  background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.05) 100%);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-}
-
-/* Gradient Text */
-.text-gradient {
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-image: linear-gradient(to right, #e4e4e7, #a1a1aa);
-}
-
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
@@ -241,5 +227,12 @@
 @media (max-width: 640px) {
   .animate-marquee {
     animation-duration: 20s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .glitch-wrapper:hover .glitch-img {
+    animation: none;
   }
 }

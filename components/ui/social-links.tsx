@@ -24,12 +24,12 @@ export function SocialLinks({ socials, className, ...props }: SocialLinksProps) 
           target="_blank"
           rel="noopener noreferrer"
           aria-label={social.name}
-          className="opacity-60 grayscale hover:grayscale-0 hover:opacity-100 transition-[filter,opacity] duration-500 cursor-pointer"
+          className="p-2 -m-2 rounded-lg opacity-80 hover:opacity-100 focus-visible:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-500 transition-opacity duration-200"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={social.image}
-            alt={social.name}
+            alt=""
             width={32}
             height={32}
             className="w-7 h-7 sm:w-8 sm:h-8"
